@@ -18,23 +18,24 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 ```text
 💬 Programming Languages: 
-Python                   5 mins              █████████████████████████   100.00 % 
+Markdown                 21 mins             ████████████████████████░   95.47 % 
+Python                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
 
 🔥 Editors: 
-VS Code                  3 mins              ████████████████░░░░░░░░░   64.12 % 
-Claude Code              2 mins              █████████░░░░░░░░░░░░░░░░   35.88 % 
+VS Code                  16 mins             ██████████████████░░░░░░░   70.96 % 
+Claude Code              6 mins              ███████░░░░░░░░░░░░░░░░░░   29.04 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 mins (35.88%)
+⏱ AI Coding Time: 19 mins (85.69%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 65,069 Input Tokens, 634 Output Tokens
+🔤 127,764 Input Tokens, 21,015 Output Tokens
 
-💵 $2.27 Estimated AI Cost This Week
+💵 $4.46 Estimated AI Cost This Week
 
 🧠 1 AI Sessions, 3 AI Prompts
 
@@ -43,7 +44,7 @@ GLM                      0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 23 characters per prompt
+📚 Verbose Prompter — average 5,887 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -61,7 +62,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 19:20:47 UTC
+ Last Updated on 05/12/2026 18:53:46 UTC
 <!--END_SECTION:waka-->
 
 <!-- if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
