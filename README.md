@@ -2,7 +2,7 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-165%20hrs%2027%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-165%20hrs%2047%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -18,34 +18,35 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 ```text
 💬 Programming Languages: 
-Markdown                 21 mins             ████████████████████████░   95.47 % 
-Python                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+Markdown                 32 mins             █████████████████████░░░░   84.65 % 
+Other                    4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.70 % 
+Python                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
 
 🔥 Editors: 
-VS Code                  16 mins             ██████████████████░░░░░░░   70.96 % 
-Claude Code              6 mins              ███████░░░░░░░░░░░░░░░░░░   29.04 % 
+VS Code                  27 mins             ██████████████████░░░░░░░   70.01 % 
+Claude Code              11 mins             ███████░░░░░░░░░░░░░░░░░░   29.99 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 mins (85.69%)
+⏱ AI Coding Time: 32 mins (82.85%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 127,764 Input Tokens, 21,015 Output Tokens
+🔤 220,303 Input Tokens, 26,592 Output Tokens
 
-💵 $4.46 Estimated AI Cost This Week
+💵 $5.70 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 3 AI Prompts
+🧠 3 AI Sessions, 12 AI Prompts
 
 K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📚 Verbose Prompter — average 5,887 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📚 Verbose Prompter — average 1,509 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -62,7 +63,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 18:53:46 UTC
+ Last Updated on 06/12/2026 18:50:41 UTC
 <!--END_SECTION:waka-->
 
 <!-- if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
