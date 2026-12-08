@@ -18,36 +18,38 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 ```text
 💬 Programming Languages: 
-Markdown                 32 mins             █████████████████████░░░░   84.65 % 
-Other                    4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.70 % 
-Python                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+Markdown                 1 hr 9 mins         ██████████████░░░░░░░░░░░   54.81 % 
+TypeScript               42 mins             ████████░░░░░░░░░░░░░░░░░   33.24 % 
+Python                   6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
+Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+JSON                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
 
 🔥 Editors: 
-VS Code                  27 mins             ██████████████████░░░░░░░   70.01 % 
-Claude Code              11 mins             ███████░░░░░░░░░░░░░░░░░░   29.99 % 
+VS Code                  1 hr 46 mins        █████████████████████░░░░   84.30 % 
+Claude Code              19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 mins (82.85%)
+⏱ AI Coding Time: 1 hr 52 mins (88.93%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 220,303 Input Tokens, 26,592 Output Tokens
+🔤 786,457 Input Tokens, 55,563 Output Tokens
 
-💵 $5.70 Estimated AI Cost This Week
+💵 $15.03 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 12 AI Prompts
+🧠 5 AI Sessions, 19 AI Prompts
 
-K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+K                        4 lines             █████████████████████████   100.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📚 Verbose Prompter — average 1,509 characters per prompt
+📄 Detailed Prompter — average 1,364 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -63,7 +65,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 23:57:57 UTC
+ Last Updated on 08/12/2026 22:02:31 UTC
 <!--END_SECTION:waka-->
 
 <!-- if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
