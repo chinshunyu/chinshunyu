@@ -2,7 +2,7 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-166%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-167%20hrs%2020%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -18,38 +18,39 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 ```text
 💬 Programming Languages: 
-Markdown                 1 hr 9 mins         ██████████████░░░░░░░░░░░   54.81 % 
-TypeScript               42 mins             ████████░░░░░░░░░░░░░░░░░   33.24 % 
-Python                   6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
-Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
-JSON                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+Markdown                 2 hrs 47 mins       ████████████████░░░░░░░░░   63.70 % 
+TypeScript               48 mins             █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
+Text                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
+Python                   11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+Other                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
 
 🔥 Editors: 
-VS Code                  1 hr 46 mins        █████████████████████░░░░   84.30 % 
-Claude Code              19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
+VS Code                  2 hrs 21 mins       █████████████░░░░░░░░░░░░   53.87 % 
+Claude Code              2 hrs               ████████████░░░░░░░░░░░░░   46.13 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 52 mins (88.93%)
+⏱ AI Coding Time: 4 hrs 5 mins (93.63%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 81 lines written by AI, 1 lines written by hand (98.78% AI-written)
 
-🔤 786,457 Input Tokens, 55,563 Output Tokens
+🔤 1,540,302 Input Tokens, 107,128 Output Tokens
 
-💵 $15.03 Estimated AI Cost This Week
+💵 $40.99 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 19 AI Prompts
+🧠 8 AI Sessions, 44 AI Prompts
 
-K                        4 lines             █████████████████████████   100.00 % 
+DeepSeek                 387 lines           ████████████████████░░░░░   81.99 % 
+K                        85 lines            █████░░░░░░░░░░░░░░░░░░░░   18.01 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📄 Detailed Prompter — average 1,364 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🤖 AI-Driven — 98.78% of written lines came from AI
+📚 Verbose Prompter — average 15,256 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.21% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -65,7 +66,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 22:02:31 UTC
+ Last Updated on 10/12/2026 01:02:22 UTC
 <!--END_SECTION:waka-->
 
 <!-- if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
