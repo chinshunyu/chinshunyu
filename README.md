@@ -2,7 +2,7 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-173%20hrs%2050%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-175%20hrs%2052%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -18,29 +18,29 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 ```text
 💬 Programming Languages: 
-TypeScript               4 hrs 59 mins       ████████████░░░░░░░░░░░░░   46.45 % 
-Markdown                 3 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   32.99 % 
-JSON                     48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-Text                     23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
-Git Config               21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
+TypeScript               4 hrs 59 mins       ████████████░░░░░░░░░░░░░   48.15 % 
+Markdown                 3 hrs 11 mins       ████████░░░░░░░░░░░░░░░░░   30.70 % 
+JSON                     48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
+Text                     23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+Git Config               21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 57 mins       ██████████████░░░░░░░░░░░   55.43 % 
-VS Code                  4 hrs 47 mins       ███████████░░░░░░░░░░░░░░   44.57 % 
+Claude Code              5 hrs 51 mins       ██████████████░░░░░░░░░░░   56.39 % 
+VS Code                  4 hrs 31 mins       ███████████░░░░░░░░░░░░░░   43.61 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 24 mins (96.72%)
+⏱ AI Coding Time: 10 hrs 5 mins (97.11%)
 
 ✍️ 821 lines written by AI, 13 lines written by hand (98.44% AI-written)
 
-🔤 17,643,117 Input Tokens, 337,373 Output Tokens
+🔤 17,515,353 Input Tokens, 316,358 Output Tokens
 
-💵 $324.38 Estimated AI Cost This Week
+💵 $321.98 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 118 AI Prompts
+🧠 13 AI Sessions, 115 AI Prompts
 
 K                        571 lines           █████████████░░░░░░░░░░░░   53.67 % 
 DeepSeek                 493 lines           ████████████░░░░░░░░░░░░░   46.33 % 
@@ -48,8 +48,8 @@ GLM                      0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 98.44% of written lines came from AI
-📚 Verbose Prompter — average 7,376 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📚 Verbose Prompter — average 7,415 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0.91% of changed lines were hand-edited
 ```
 
@@ -66,7 +66,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 03:34:20 UTC
+ Last Updated on 13/12/2026 02:10:21 UTC
 <!--END_SECTION:waka-->
 
 <!-- if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
