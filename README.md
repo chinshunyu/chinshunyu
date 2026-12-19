@@ -75,7 +75,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 🚧 **my todoist stats:**
 
 <!-- TODO-IST:START -->
-🏆 111 Karma Points           
+🏆 81 Karma Points           
 🌸 Completed 0 tasks today           
 ✅ Completed 70 tasks so far           
 📋 26 tasks remaining
