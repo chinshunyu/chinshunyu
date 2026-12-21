@@ -18,38 +18,16 @@ To get contact with me, E-mail me at [📧](mailto:watanabe_tohru@amiverse.uk) :
 
 ```text
 💬 Programming Languages: 
-Other                    4 hrs 52 mins       ████████████░░░░░░░░░░░░░   48.36 % 
-TypeScript               3 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   30.92 % 
-Markdown                 1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
-Python                   52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  9 hrs 9 mins        ███████████████████████░░   90.75 % 
-Claude Code              55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 43 mins (96.4%)
-
-✍️ 2,437 lines written by AI, 1 lines written by hand (99.96% AI-written)
-
-🔤 15,592,422 Input Tokens, 449,528 Output Tokens
-
-💵 $417.10 Estimated AI Cost This Week
-
-🧠 5 AI Sessions, 95 AI Prompts
-
-K                        2,389 lines         ███████████████████████░░   92.92 % 
-DeepSeek                 182 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
-GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.96% of written lines came from AI
-📚 Verbose Prompter — average 2,064 characters per prompt
-🔁 Iterative Prompter — average 19 prompts per session
-🚀 High AI Trust — 0.04% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -65,7 +43,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 16:27:11 UTC
+ Last Updated on 21/12/2026 19:55:40 UTC
 <!--END_SECTION:waka-->
 
 <!-- if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
